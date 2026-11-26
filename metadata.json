@@ -1,0 +1,8 @@
+{
+  "name": "K&A_AUTOS",
+  "description": "K&A_AUTOS – Buy, rent, finance, and service Mercedes-Benz, Geo Wagon, BMW, Honda, Hyundai, and luxury vehicles in Ghana Cedis, plus postpaid accounts and Aza banking services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
